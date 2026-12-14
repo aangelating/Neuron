@@ -8,7 +8,7 @@
     <link rel="stylesheet" href="css/index.css">
     <link rel="icon" href="media/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.9.1/fonts/remixicon.min.css">
-
+    <script defer src="js/index.js"></script>
 <!-- Primary Meta Tags -->
 <title>Neuron</title>
 <meta name="title" content="Neuron" />
@@ -44,11 +44,11 @@
                 <li> <a class="menu__link"  href="#prices">Price</a></li>
                 <li> <a class="menu__link"  href="contact.html">Contact</a></li>
             </ul>
-            <a class="icono__menu__mobile__tablet" href="#popup-menu"><i class="ri-menu-line"></i></a>
+            <button id="trigger-menu" class="icono__menu__mobile__tablet" href="#popup-menu"><i class="ri-menu-line"></i></button>
        <!-------------------POP UP ------------------------> 
        
        <div id="popup-menu">
-        <a class="close_popup" href="#"><i class="ri-close-line"></i></a>
+        <button id="clouse-menu" class="close_popup" href="#"><i class="ri-close-line"></i></button>
         <ul class="popup__menu-nav anim-appear">
                 <li><a  class="popup__link heading-h2" href="index.html">Home</a></li>
                 <li><a  class="popup__link heading-h2" href="services.html">Services</a></li>

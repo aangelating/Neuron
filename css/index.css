@@ -88,6 +88,15 @@ ul, ol {
     list-style: none;
 }
 
+button {
+    border: none;
+    background: none;
+
+    &:hover{
+        cursor: pointer;
+    }
+}
+
 /************************COMPONENTS*****************************/
 
 h1, .heading-h1 {
@@ -284,7 +293,7 @@ label:not([for="acceptance"]){
     align-items: center;
     padding: var(--size-lg);
 
-    &:target{
+    &.active{
         display: flex;
     }
 }
